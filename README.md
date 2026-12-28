@@ -1,10 +1,13 @@
+> [!IMPORTANT]
+> Remove this line to confirm you've reviewed this PR before submitting.
+
 # Zed
 
 ## Buildroot branch
 
-This branch tracks the M3 Linux editor based on [Zed v1.33.0](https://github.com/zed-industries/zed/commit/3b41dc26161f439597e42a189131869c46775d8c). It targets native Wayland and Vulkan. Calls, screen sharing, audio and the collaboration panel are removed from the editor. AI, telemetry, automatic updates and extension installation are off by default.
+This branch tracks the M4 Linux editor based on [Zed v1.33.0](https://github.com/zed-industries/zed/commit/3b41dc26161f439597e42a189131869c46775d8c). It targets native Wayland and Vulkan. Calls, screen sharing, audio and the collaboration panel are removed from the editor. The editor allows local ACP agents. Telemetry, automatic updates and extension installation are off by default.
 
-Build with `task build STAGE=m3` in [dsoyet/buildroot](https://github.com/dsoyet/buildroot). Its recipe supplies Rust 1.100.0, the cross compiler and the patched sibling source trees `../gpui` and `../hal` required by this workspace. Only the Linux `zed` binary is validated. Other upstream targets and test features are outside this branch's scope.
+Build with `task build STAGE=m4` in [dsoyet/buildroot](https://github.com/dsoyet/buildroot). Its recipe supplies Rust 1.100.0, the cross compiler and the patched sibling source trees `../gpui` and `../hal` required by this workspace. Only the Linux `zed` binary is validated. Other upstream targets and test features are outside this branch's scope.
 
 ## Upstream README
 
