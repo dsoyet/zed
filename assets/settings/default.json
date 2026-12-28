@@ -894,7 +894,7 @@
     // Delay in milliseconds before tooltips appear for project panel titles.
     "title_tooltip_delay": "default",
     // Default width of the project panel.
-    "default_width": 240,
+    "default_width": 140,
     // Where to dock the project panel. Can be 'left' or 'right'.
     "dock": "right",
     // Spacing between worktree entries in the project panel. Can be 'comfortable' or 'standard'.
@@ -1748,9 +1748,9 @@
   // Control what info is collected by Zed.
   "telemetry": {
     // Send debug info like crash reports.
-    "diagnostics": true,
+    "diagnostics": false,
     // Send anonymized usage data like what languages you're using Zed with.
-    "metrics": true,
+    "metrics": false,
     // Allow sending requests to Anthropic models that cannot be offered with
     // Zero Data Retention
     "anthropic_retention": false,
@@ -1758,10 +1758,10 @@
   // Whether to disable all AI features in Zed.
   //
   // Default: false
-  "disable_ai": false,
+  "disable_ai": true,
   // Automatically update Zed. This setting may be ignored on Linux if
   // installed through a package manager.
-  "auto_update": true,
+  "auto_update": false,
   // How to render LSP `textDocument/documentColor` colors in the editor.
   //
   // Possible values:
@@ -2417,10 +2417,10 @@
   // If you don't want any of these extensions, add this field to your settings
   // and change the value to `false`.
   "auto_install_extensions": {
-    "html": true,
+    "html": false,
   },
   // Whether to suggest installing extensions based on the files you open.
-  "suggest_extensions": true,
+  "suggest_extensions": false,
   // The capabilities granted to extensions.
   //
   // This list can be customized to restrict what extensions are able to do.
