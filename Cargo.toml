@@ -354,16 +354,16 @@ git_ui_core = { path = "crates/git_ui_core" }
 github_releases = { path = "crates/github_releases" }
 go_to_line = { path = "crates/go_to_line" }
 google_ai = { path = "crates/google_ai" }
-gpui = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa", default-features = false }
-gpui_macros = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
-gpui_platform = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa", default-features = false }
-gpui_shared_string = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+gpui = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209", default-features = false }
+gpui_macros = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
+gpui_platform = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209", default-features = false }
+gpui_shared_string = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
 gpui_tokio = { path = "crates/gpui_tokio" }
-gpui_util = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+gpui_util = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
 grammars = { path = "crates/grammars" }
 hang_telemetry = { path = "crates/hang_telemetry" }
 html_to_markdown = { path = "crates/html_to_markdown" }
-http_client = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+http_client = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
 http_client_tls = { path = "crates/http_client_tls" }
 http_proxy = { path = "crates/http_proxy" }
 icons = { path = "crates/icons" }
@@ -432,7 +432,7 @@ prompt_store = { path = "crates/prompt_store" }
 proto = { path = "crates/proto" }
 proxy_handshake = { path = "crates/proxy_handshake" }
 recent_projects = { path = "crates/recent_projects" }
-refineable = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+refineable = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
 release_channel = { path = "crates/release_channel" }
 remote = { path = "crates/remote" }
 remote_connection = { path = "crates/remote_connection" }
@@ -460,7 +460,7 @@ snippets_ui = { path = "crates/snippets_ui" }
 sqlez = { path = "crates/sqlez" }
 sqlez_macros = { path = "crates/sqlez_macros" }
 streaming_diff = { path = "crates/streaming_diff" }
-sum_tree = { git = "https://github.com/zed-industries/gpui", rev = "72729192efec27c9f1072f5fba3c272dc38ee2fa" }
+sum_tree = { git = "https://github.com/dsoyet/gpui", rev = "024644679ea25ca050bd44ab9098e99381179209" }
 svg_preview = { path = "crates/svg_preview" }
 syntax_theme = { path = "crates/syntax_theme" }
 system_specs = { path = "crates/system_specs" }
