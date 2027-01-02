@@ -4,6 +4,7 @@ $root=Split-Path -Parent $PSScriptRoot
 Push-Location $root
 try {
     $env:ZED_UPDATE_EXPLANATION='This Zed fork is updated through Scoop: scoop update dev/zed'
+    $env:RELEASE_VERSION='1.33.0'
     $env:CARGO_PROFILE_RELEASE_LTO='false'
     $env:CARGO_PROFILE_RELEASE_DEBUG='0'
     $env:CARGO_PROFILE_RELEASE_CODEGEN_UNITS='16'
